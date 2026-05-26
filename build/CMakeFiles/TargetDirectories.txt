@@ -1,0 +1,6 @@
+/home/amol/git_repos/mcu-hal/build/CMakeFiles/mcu-hal.dir
+/home/amol/git_repos/mcu-hal/build/CMakeFiles/edit_cache.dir
+/home/amol/git_repos/mcu-hal/build/CMakeFiles/rebuild_cache.dir
+/home/amol/git_repos/mcu-hal/build/tests/host/CMakeFiles/test_host.dir
+/home/amol/git_repos/mcu-hal/build/tests/host/CMakeFiles/edit_cache.dir
+/home/amol/git_repos/mcu-hal/build/tests/host/CMakeFiles/rebuild_cache.dir

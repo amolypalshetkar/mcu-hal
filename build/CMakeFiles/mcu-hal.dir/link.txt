@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmcu-hal.a CMakeFiles/mcu-hal.dir/src/hal_i2c.c.o CMakeFiles/mcu-hal.dir/src/hal_spi.c.o CMakeFiles/mcu-hal.dir/src/hal_uart.c.o CMakeFiles/mcu-hal.dir/tests/host/host_i2c.c.o CMakeFiles/mcu-hal.dir/tests/host/host_spi.c.o CMakeFiles/mcu-hal.dir/tests/host/host_uart.c.o
+/usr/bin/ranlib libmcu-hal.a

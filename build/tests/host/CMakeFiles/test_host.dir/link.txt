@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/test_host.dir/test_main.c.o CMakeFiles/test_host.dir/host_i2c.c.o CMakeFiles/test_host.dir/host_spi.c.o CMakeFiles/test_host.dir/host_uart.c.o -o test_host  ../../libmcu-hal.a 
